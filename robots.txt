@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fel101.github.io/sitemap.xml

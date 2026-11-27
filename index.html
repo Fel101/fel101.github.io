@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fel’s Studio | Local voice, dialogue and game character tools</title>
+  <meta name="description" content="Four free, open-source apps for your PC. Record and check voice clips, render dialogue with offline text-to-speech, create game characters, and chat with local AI companions.">
+  <meta name="theme-color" content="#171721">
+  <link rel="canonical" href="https://fel101.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Fel’s Studio | Local voice and character tools">
+  <meta property="og:description" content="Record a voice, render dialogue, build game characters, and bring them into chat on your own PC.">
+  <meta property="og:url" content="https://fel101.github.io/">
+  <meta property="og:image" content="https://fel101.github.io/assets/forge-styles.jpg">
+  <meta property="og:image:alt" content="One NPC Forge character drawn in a range of art styles">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="./" aria-label="Fel’s Studio home">Fel’s <span>Studio</span></a>
+      <nav aria-label="Main">
+        <a href="#apps">Apps</a>
+        <a href="#demo">Demo</a>
+        <a href="https://github.com/Fel101">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="shell">
+      <section class="hero" aria-labelledby="title">
+        <div class="hero-copy">
+          <h1 id="title">Record a voice.<br><em>Build a character.</em></h1>
+          <p>Four free, open-source apps for recording voices, making spoken scenes and game characters, and chatting with them on your own PC.</p>
+          <div class="actions">
+            <a class="button primary" href="#apps">Explore the apps</a>
+            <a class="button secondary" href="#demo">Hear a scene</a>
+          </div>
+        </div>
+        <figure class="hero-art">
+          <img src="assets/forge-styles.jpg" width="1232" height="710" alt="A grid of portraits showing the same gardener in pixel art, illustration, and other styles">
+          <figcaption>Mirabel Millbrook, one NPC Forge character in 17 art styles.</figcaption>
+        </figure>
+      </section>
+
+      <section class="demo" id="demo" aria-labelledby="demo-title">
+        <div>
+          <h2 id="demo-title">Hear what Voice Lab makes</h2>
+          <p>A 40-second scene rendered on a CPU with Kokoro’s preset AI voices.</p>
+        </div>
+        <div class="player">
+          <audio controls preload="none" aria-label="Voice Lab’s 40-second Kokoro scene">
+            <source src="assets/kokoro-demo.mp3" type="audio/mpeg">
+            <a href="assets/kokoro-demo.mp3">Listen to the MP3</a>
+          </audio>
+          <a href="assets/kokoro-demo.json">Script and model details</a>
+        </div>
+      </section>
+
+      <section class="apps" id="apps" aria-labelledby="apps-title">
+        <div class="section-heading">
+          <h2 id="apps-title">Choose an app</h2>
+          <p>Use any app on its own, or bring a character and their voice from one app into another.</p>
+        </div>
+
+        <div class="app-grid">
+          <article class="app slate" id="voice-slate">
+            <div class="app-media">
+              <img src="assets/slate.webp" width="1040" height="694" loading="lazy" alt="Voice Slate’s recording editor with a waveform and spectrogram">
+            </div>
+            <div class="app-copy">
+              <h3>Voice Slate</h3>
+              <p class="app-job">Windows voice recorder with ACX checks</p>
+              <p>Record and edit clips, check auditions against ACX audio limits, and keep transcripts and usage permissions alongside each recording.</p>
+              <div class="actions">
+                <a class="button primary" href="https://github.com/Fel101/fels-voice-slate/releases/latest" aria-label="Download Voice Slate for Windows">Download for Windows</a>
+                <a href="https://github.com/Fel101/fels-voice-slate" aria-label="Voice Slate source and documentation">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="app lab" id="voice-lab">
+            <div class="app-media">
+              <img src="assets/lab.webp" width="1040" height="582" loading="lazy" alt="Voice Lab’s Perform workspace with settings for generating a spoken take">
+            </div>
+            <div class="app-copy">
+              <h3>Voice Lab</h3>
+              <p class="app-job">Offline text-to-speech for Windows</p>
+              <p>Turn scripts into spoken scenes and audiobooks. Start with Kokoro on a CPU, or design voices, compare takes, and export the audio. Models run locally after setup.</p>
+              <div class="actions">
+                <a class="button primary" href="https://github.com/Fel101/fels-voice-lab/releases/latest" aria-label="Download Voice Lab for Windows">Download for Windows</a>
+                <a href="https://github.com/Fel101/fels-voice-lab" aria-label="Voice Lab source and documentation">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="app forge" id="npc-forge">
+            <div class="app-media">
+              <video controls playsinline preload="none" poster="assets/forge-walk.webp" width="680" height="400" aria-label="Silent recording of Mirabel walking around a herb garden in Godot">
+                <source src="assets/forge-walk.mp4" type="video/mp4">
+                <a href="assets/forge-walk.mp4">Watch the Godot walk cycle</a>
+              </video>
+            </div>
+            <div class="app-copy">
+              <h3>NPC Forge</h3>
+              <p class="app-job">Character generator for Godot and Unity</p>
+              <p>Create character sheets and dialogue on a CPU. Use ComfyUI and a suitable GPU for portraits, sprites, walk cycles, and rigged 3D models.</p>
+              <div class="actions">
+                <a class="button primary" href="https://github.com/Fel101/fels-npc-forge/releases/latest" aria-label="Download NPC Forge for Windows">Download for Windows</a>
+                <a href="https://github.com/Fel101/fels-npc-forge/blob/main/docs/gallery.md" aria-label="NPC Forge gallery and demos">Gallery</a>
+                <a href="https://github.com/Fel101/fels-npc-forge" aria-label="NPC Forge source and documentation">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="app altera" id="altera">
+            <div class="app-media">
+              <img src="assets/altera.webp" width="1040" height="650" loading="lazy" alt="An Altera chat with a fictional companion and their portrait">
+            </div>
+            <div class="app-copy">
+              <h3>Altera</h3>
+              <p class="app-job">Local AI companion with memory</p>
+              <p>Chat with characters that remember past conversations. Use Ollama or LM Studio to run the chat model on your PC, and connect Voice Lab for spoken replies.</p>
+              <div class="actions">
+                <a class="button primary" href="https://github.com/Fel101/fels-altera/releases/latest" aria-label="Download Altera for Windows">Download for Windows</a>
+                <a href="https://github.com/Fel101/fels-altera" aria-label="Altera source and documentation">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="workflow" aria-labelledby="workflow-title">
+        <h2 id="workflow-title">Bring the same voice and character along</h2>
+        <p>A recording from Slate can become a Cast voice in Voice Lab. Give that voice to an NPC Forge character, then bring the character and voice into Altera for chat.</p>
+        <a href="https://github.com/Fel101/fels-voice-lab/blob/main/docs/CONNECT.md#the-other-apps-of-fels-studio">How to connect the apps</a>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="shell footer-inner">
+      <a class="brand" href="./" aria-label="Fel’s Studio home">Fel’s <span>Studio</span></a>
+      <a href="https://github.com/Fel101">Fel101 on GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>
