@@ -55,6 +55,16 @@ nav a:hover, footer a:hover { color: var(--text); text-decoration: underline; }
 .player audio { width: min(100%, 28rem); height: 3.35rem; }
 .player a { font-size: .9rem; }
 
+.mirabel { padding-block: clamp(2.75rem, 6vw, 4.5rem) 0; }
+.mirabel > p { color: var(--muted); margin-top: .6rem; }
+.mirabel-steps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; padding: 0; list-style-position: inside; }
+.mirabel-steps li { background: var(--panel); padding: 1.25rem; border: 1px solid var(--border); border-radius: .75rem; }
+.mirabel-steps li::marker { color: var(--accent); font-weight: 650; }
+.mirabel-steps h3 { display: inline; font-size: 1.4rem; }
+.mirabel-steps p, .mirabel-steps .player { margin-top: .5rem; }
+.mirabel-steps .step-needs, .release-size { color: var(--muted); font-size: .9rem; }
+.release-size { white-space: nowrap; }
+
 .apps { padding-block: clamp(3rem, 7vw, 5.75rem); }
 .section-heading { margin-bottom: 1.6rem; }
 .app-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1rem, 2vw, 1.6rem); }
@@ -98,7 +108,11 @@ footer { border-top: 1px solid var(--border); }
 
 @media (max-width: 42rem) {
   .shell { width: calc(100% - 2rem); }
-  .demo, .app-grid { grid-template-columns: 1fr; }
+  .demo, .app-grid, .mirabel-steps { grid-template-columns: 1fr; }
   .hero h1 { font-size: clamp(2.55rem, 10vw, 4.25rem); }
   nav { gap: .8rem; }
+}
+
+@media (max-width: 25rem) {
+  .header-inner { flex-wrap: wrap; justify-content: flex-start; padding-block: .75rem; }
 }

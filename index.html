@@ -14,6 +14,7 @@
   <meta property="og:image" content="https://fel101.github.io/assets/forge-styles.jpg">
   <meta property="og:image:alt" content="One NPC Forge character drawn in a range of art styles">
   <link rel="stylesheet" href="styles.css">
+  <script src="downloads.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -36,7 +37,7 @@
           <p>Four free, open-source apps for recording voices, making spoken scenes and game characters, and chatting with them on your own PC.</p>
           <div class="actions">
             <a class="button primary" href="#apps">Explore the apps</a>
-            <a class="button secondary" href="#demo">Hear a scene</a>
+            <a class="button secondary" href="#mirabel">Try the Mirabel demo</a>
           </div>
         </div>
         <figure class="hero-art">
@@ -59,10 +60,48 @@
         </div>
       </section>
 
+      <section class="mirabel" id="mirabel" aria-labelledby="mirabel-title">
+        <h2 id="mirabel-title">Meet Mirabel Millbrook</h2>
+        <p>Hear the gardener from the portrait gallery, then bring her into Altera or give her a new line in Voice Lab.</p>
+        <ol class="mirabel-steps">
+          <li>
+            <h3>Hear her greeting</h3>
+            <p>“Mind the thyme by the gate. It likes a little sun and a lot of room.”</p>
+            <div class="player">
+              <audio controls preload="none" aria-label="Mirabel’s greeting, spoken by a synthetic Kokoro voice">
+                <source src="assets/mirabel-line.wav" type="audio/wav">
+                <a href="assets/mirabel-line.wav">Listen to Mirabel’s greeting</a>
+              </audio>
+            </div>
+            <p class="step-needs">Plays in your browser. No app to install.</p>
+          </li>
+          <li>
+            <h3>Get her character card</h3>
+            <p>The card has Mirabel’s portrait, greeting, and character details from NPC Forge.</p>
+            <p><a href="assets/mirabel-millbrook.charx" download>Download Mirabel’s character card (.charx)</a></p>
+            <p class="step-needs">The card is ready to use. NPC Forge and ComfyUI are optional.</p>
+          </li>
+          <li>
+            <h3>Chat in Altera</h3>
+            <p>Start Altera. On Home choose <strong>Characters → Import a card</strong>, then select Mirabel’s file. Ask her what to plant by the gate.</p>
+            <p><a href="http://127.0.0.1:8767/home">Open Altera on this PC</a> · <a href="#altera">Get Altera</a></p>
+            <p class="step-needs">Needs Altera and a configured provider such as Ollama or LM Studio. Altera’s setup shows the download size for the suggested chat model.</p>
+          </li>
+          <li>
+            <h3>Change her line in Voice Lab</h3>
+            <p>Open <strong>Model studio</strong>, choose <strong>Kokoro 82M</strong> and <strong>Heart</strong>, then replace the text and select <strong>Generate</strong>.</p>
+            <p><a href="http://127.0.0.1:8765/#studio">Open Voice Lab on this PC</a> · <a href="#voice-lab">Get Voice Lab</a></p>
+            <p class="step-needs">Needs Voice Lab and one Kokoro download. The CPU version downloads about 0.6 GB and works without a GPU.</p>
+          </li>
+        </ol>
+        <a href="assets/mirabel-credits.html">Mirabel’s asset credits and permissions</a>
+      </section>
+
       <section class="apps" id="apps" aria-labelledby="apps-title">
         <div class="section-heading">
           <h2 id="apps-title">Choose an app</h2>
           <p>Use any app on its own, or bring a character and their voice from one app into another.</p>
+          <p>Windows may show a publisher warning. You can verify each installer against its release’s SHA-256 checksum.</p>
         </div>
 
         <div class="app-grid">
@@ -74,8 +113,13 @@
               <h3>Voice Slate</h3>
               <p class="app-job">Windows voice recorder with ACX checks</p>
               <p>Record and edit clips, check auditions against ACX audio limits, and keep transcripts and usage permissions alongside each recording.</p>
-              <div class="actions">
-                <a class="button primary" href="https://github.com/Fel101/fels-voice-slate/releases/latest" aria-label="Download Voice Slate for Windows">Download for Windows</a>
+              <div class="actions" data-release-repo="fels-voice-slate" data-app-name="Voice Slate">
+                <!-- download:slate -->
+                <a class="button primary" data-installer href="https://github.com/Fel101/fels-voice-slate/releases/download/v1.0.0/Fels-Voice-Slate-1.0.0-Setup.exe" aria-label="Download Voice Slate for Windows, version 1.0.0, 59.3 MB">Download for Windows</a>
+                <span class="release-size" data-release-size>v1.0.0 · 59.3 MB</span>
+                <a data-release-notes href="https://github.com/Fel101/fels-voice-slate/releases/tag/v1.0.0" aria-label="Voice Slate release notes">Release notes</a>
+                <a data-checksum href="https://github.com/Fel101/fels-voice-slate/releases/download/v1.0.0/SHA256SUMS" aria-label="Voice Slate SHA-256 checksums">SHA-256</a>
+                <!-- /download -->
                 <a href="https://github.com/Fel101/fels-voice-slate" aria-label="Voice Slate source and documentation">GitHub</a>
               </div>
             </div>
@@ -89,8 +133,13 @@
               <h3>Voice Lab</h3>
               <p class="app-job">Offline text-to-speech for Windows</p>
               <p>Turn scripts into spoken scenes and audiobooks. Start with Kokoro on a CPU, or design voices, compare takes, and export the audio. Models run locally after setup.</p>
-              <div class="actions">
-                <a class="button primary" href="https://github.com/Fel101/fels-voice-lab/releases/latest" aria-label="Download Voice Lab for Windows">Download for Windows</a>
+              <div class="actions" data-release-repo="fels-voice-lab" data-app-name="Voice Lab">
+                <!-- download:lab -->
+                <a class="button primary" data-installer href="https://github.com/Fel101/fels-voice-lab/releases/download/v1.0.0/FelsVoiceLab-Setup-1.0.0.exe" aria-label="Download Voice Lab for Windows, version 1.0.0, 72.5 MB">Download for Windows</a>
+                <span class="release-size" data-release-size>v1.0.0 · 72.5 MB</span>
+                <a data-release-notes href="https://github.com/Fel101/fels-voice-lab/releases/tag/v1.0.0" aria-label="Voice Lab release notes">Release notes</a>
+                <a data-checksum href="https://github.com/Fel101/fels-voice-lab/releases/download/v1.0.0/SHA256SUMS" aria-label="Voice Lab SHA-256 checksums">SHA-256</a>
+                <!-- /download -->
                 <a href="https://github.com/Fel101/fels-voice-lab" aria-label="Voice Lab source and documentation">GitHub</a>
               </div>
             </div>
@@ -107,8 +156,13 @@
               <h3>NPC Forge</h3>
               <p class="app-job">Character generator for Godot and Unity</p>
               <p>Create character sheets and dialogue on a CPU. Use ComfyUI and a suitable GPU for portraits, sprites, walk cycles, and rigged 3D models.</p>
-              <div class="actions">
-                <a class="button primary" href="https://github.com/Fel101/fels-npc-forge/releases/latest" aria-label="Download NPC Forge for Windows">Download for Windows</a>
+              <div class="actions" data-release-repo="fels-npc-forge" data-app-name="NPC Forge">
+                <!-- download:forge -->
+                <a class="button primary" data-installer href="https://github.com/Fel101/fels-npc-forge/releases/download/v1.1.0/FelsNPCForge-Setup-1.1.0.exe" aria-label="Download NPC Forge for Windows, version 1.1.0, 38.8 MB">Download for Windows</a>
+                <span class="release-size" data-release-size>v1.1.0 · 38.8 MB</span>
+                <a data-release-notes href="https://github.com/Fel101/fels-npc-forge/releases/tag/v1.1.0" aria-label="NPC Forge release notes">Release notes</a>
+                <a data-checksum href="https://github.com/Fel101/fels-npc-forge/releases/download/v1.1.0/SHA256SUMS" aria-label="NPC Forge SHA-256 checksums">SHA-256</a>
+                <!-- /download -->
                 <a href="https://github.com/Fel101/fels-npc-forge/blob/main/docs/gallery.md" aria-label="NPC Forge demos and Library screenshots">Gallery</a>
                 <a href="https://github.com/Fel101/fels-npc-forge" aria-label="NPC Forge source and documentation">GitHub</a>
               </div>
@@ -123,8 +177,13 @@
               <h3>Altera</h3>
               <p class="app-job">Local AI companion with memory</p>
               <p>Chat with characters that remember past conversations. Use Ollama or LM Studio to run the chat model on your PC, and connect Voice Lab for spoken replies.</p>
-              <div class="actions">
-                <a class="button primary" href="https://github.com/Fel101/fels-altera/releases/latest" aria-label="Download Altera for Windows">Download for Windows</a>
+              <div class="actions" data-release-repo="fels-altera" data-app-name="Altera">
+                <!-- download:altera -->
+                <a class="button primary" data-installer href="https://github.com/Fel101/fels-altera/releases/download/v1.0.0/FelsAltera-Setup-1.0.0.exe" aria-label="Download Altera for Windows, version 1.0.0, 176.4 MB">Download for Windows</a>
+                <span class="release-size" data-release-size>v1.0.0 · 176.4 MB</span>
+                <a data-release-notes href="https://github.com/Fel101/fels-altera/releases/tag/v1.0.0" aria-label="Altera release notes">Release notes</a>
+                <a data-checksum href="https://github.com/Fel101/fels-altera/releases/download/v1.0.0/SHA256SUMS" aria-label="Altera SHA-256 checksums">SHA-256</a>
+                <!-- /download -->
                 <a href="https://github.com/Fel101/fels-altera" aria-label="Altera source and documentation">GitHub</a>
               </div>
             </div>

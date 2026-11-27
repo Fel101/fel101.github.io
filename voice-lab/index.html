@@ -18,6 +18,7 @@
   <meta property="og:image:alt" content="Voice Lab’s Perform workspace for generating a spoken take">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="../styles.css">
+  <script src="../downloads.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -62,8 +63,13 @@
         <li>Install Kokoro 82M from Home. Choose CPU in <strong>Models &amp; features</strong> to use the smaller model download.</li>
         <li>Select <strong>Open the sample scene</strong> to render the built-in two-character script.</li>
       </ol>
-      <div class="actions">
-        <a class="button primary" href="https://github.com/Fel101/fels-voice-lab/releases/latest">Download for Windows</a>
+      <div class="actions" data-release-repo="fels-voice-lab" data-app-name="Voice Lab">
+        <!-- download:lab -->
+        <a class="button primary" data-installer href="https://github.com/Fel101/fels-voice-lab/releases/download/v1.0.0/FelsVoiceLab-Setup-1.0.0.exe" aria-label="Download Voice Lab for Windows, version 1.0.0, 72.5 MB">Download for Windows</a>
+        <span class="release-size" data-release-size>v1.0.0 · 72.5 MB</span>
+        <a data-release-notes href="https://github.com/Fel101/fels-voice-lab/releases/tag/v1.0.0" aria-label="Voice Lab release notes">Release notes</a>
+        <a data-checksum href="https://github.com/Fel101/fels-voice-lab/releases/download/v1.0.0/SHA256SUMS" aria-label="Voice Lab SHA-256 checksums">SHA-256</a>
+        <!-- /download -->
         <a href="https://github.com/Fel101/fels-voice-lab#quick-start">Read the setup guide</a>
       </div>
     </section>
