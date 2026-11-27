@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Offline text-to-speech demo for Windows | Fel’s Voice Lab</title>
+  <meta name="description" content="Hear a 40-second sample made with Fel’s Voice Lab and Kokoro 82M on a CPU. Read the transcript and try the free, open-source Windows app.">
+  <meta name="theme-color" content="#171721">
+  <link rel="canonical" href="https://fel101.github.io/voice-lab/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Fel’s Studio">
+  <meta property="og:url" content="https://fel101.github.io/voice-lab/">
+  <meta property="og:title" content="Hear what offline text-to-speech sounds like on Windows">
+  <meta property="og:description" content="Seven lines, six Kokoro voices, and a 40-second sample rendered on a CPU with Fel’s Voice Lab. Listen in your browser.">
+  <meta property="og:image" content="https://fel101.github.io/assets/lab-preview.jpg">
+  <meta property="og:image:width" content="1040">
+  <meta property="og:image:height" content="582">
+  <meta property="og:image:alt" content="Voice Lab’s Perform workspace for generating a spoken take">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="../" aria-label="Fel’s Studio home">Fel’s <span>Studio</span></a>
+      <nav aria-label="Main">
+        <a href="../#apps">Apps</a>
+        <a href="#try-it">Try it</a>
+        <a href="https://github.com/Fel101/fels-voice-lab">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell sample-page" id="main">
+    <section class="sample-intro" aria-labelledby="title">
+      <div>
+        <p class="sample-app">Fel’s Voice Lab</p>
+        <h1 id="title">Offline <span>text-to-speech</span> for Windows</h1>
+        <p>Listen to a 40-second sample rendered on a mini PC’s CPU with six of Kokoro 82M’s preset AI voices. It includes American and British English, Spanish, and French.</p>
+        <div class="player sample-player">
+          <audio controls preload="metadata" aria-label="Voice Lab’s 40-second Kokoro sample">
+            <source src="../assets/kokoro-demo.mp3" type="audio/mpeg">
+            <a href="../assets/kokoro-demo.mp3">Listen to the MP3</a>
+          </audio>
+          <div class="actions">
+            <a href="#transcript">Read the transcript</a>
+            <a href="../assets/kokoro-demo.mp3" download>Download MP3</a>
+          </div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="../assets/lab.webp" width="1040" height="582" alt="Voice Lab’s Perform workspace with settings for generating a spoken take">
+        <figcaption>Voice Lab’s Perform workspace.</figcaption>
+      </figure>
+    </section>
+
+    <section class="sample-section" id="try-it" aria-labelledby="try-it-title">
+      <h2 id="try-it-title">Render a scene on your own PC</h2>
+      <ol class="sample-steps">
+        <li>Install Voice Lab on Windows 10 or 11.</li>
+        <li>Install Kokoro 82M from Home. Choose CPU in <strong>Models &amp; features</strong> to use the smaller model download.</li>
+        <li>Select <strong>Open the sample scene</strong> to render the built-in two-character script.</li>
+      </ol>
+      <div class="actions">
+        <a class="button primary" href="https://github.com/Fel101/fels-voice-lab/releases/latest">Download for Windows</a>
+        <a href="https://github.com/Fel101/fels-voice-lab#quick-start">Read the setup guide</a>
+      </div>
+    </section>
+
+    <section class="sample-section" id="transcript" aria-labelledby="transcript-title">
+      <h2 id="transcript-title">Transcript</h2>
+      <dl class="sample-lines">
+        <dt>Heart</dt>
+        <dd>Hello, and welcome to Fel's Voice Lab. Everything you hear was made on a mini PC, using only its processor. No cloud, and no graphics card.</dd>
+        <dt>George</dt>
+        <dd>Every voice is one of Kokoro's preset voices. The Lab casts them as characters, directs their lines, and keeps every take.</dd>
+        <dt>Emma</dt>
+        <dd>A scene comes together line by line, and the whole of it exports as one package, with captions and lip-sync tracks.</dd>
+        <dt>Michael</dt>
+        <dd>And every file it makes says, inside it, that the voice is synthetic.</dd>
+        <dt>Dora</dt>
+        <dd lang="es">También habla español.</dd>
+        <dt>Siwis</dt>
+        <dd lang="fr">Et le français, aussi.</dd>
+        <dt>Heart</dt>
+        <dd>Have a listen, then make it your own.</dd>
+      </dl>
+      <a href="../assets/kokoro-demo.json">Voice and model details (JSON)</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell footer-inner">
+      <a class="brand" href="../" aria-label="Fel’s Studio home">Fel’s <span>Studio</span></a>
+      <a href="https://github.com/Fel101/fels-voice-lab">Voice Lab on GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>
