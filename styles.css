@@ -75,7 +75,6 @@ nav a:hover, footer a:hover { color: var(--text); text-decoration: underline; }
 .altera { --app-accent: #f5afb8; }
 .app-media { background: #12121a; aspect-ratio: 1.8; display: grid; width: 100%; overflow: hidden; }
 .app-media > img, .app-media > video { width: 100%; height: 100%; object-fit: contain; }
-.slate .app-media > img, .altera .app-media > img { object-fit: cover; object-position: top; }
 .app-copy { padding: clamp(1.1rem, 2.5vw, 1.75rem); display: flex; align-items: flex-start; flex-direction: column; flex: 1; gap: .6rem; }
 .app-copy h3 { font-size: clamp(1.85rem, 4vw, 2.55rem); }
 .app-copy p { color: var(--muted); }
