@@ -99,9 +99,15 @@ footer { border-top: 1px solid var(--border); }
 .sample-lines { display: grid; grid-template-columns: max-content minmax(0, 36rem); gap: .75rem 1.25rem; margin-block: 1.1rem 1.25rem; }
 .sample-lines dt { color: #e2b4ff; font-weight: 650; }
 .sample-lines dd { margin: 0; color: var(--muted); }
+.sample-game { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(1.5rem, 4vw, 3rem); }
+.sample-game p { color: var(--muted); margin-top: .75rem; }
+.sample-game .player + .actions { margin-top: 1rem; }
+.sample-game .sample-note { font-size: .9rem; }
+.sample-details { margin-top: 1.5rem; }
+.sample-details summary { color: var(--accent); cursor: pointer; width: fit-content; }
 
 @media (max-width: 54rem) {
-  .hero, .sample-intro { grid-template-columns: 1fr; }
+  .hero, .sample-intro, .sample-game { grid-template-columns: 1fr; }
   .hero-art { max-width: 44rem; }
 }
 

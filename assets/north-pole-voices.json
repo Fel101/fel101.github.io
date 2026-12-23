@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "file": "north-pole-voices.mp3",
+  "sha256": "8387484f66ed9e4e1c3a953bf315897dfb9c79160c5dd0e5c966d1c152011eeb",
+  "bytes": 207924,
+  "seconds": 25.86,
+  "made_with": "Fel's Voice Lab 0.1.0, POST /api/speak for each line on a graphics card, joined with short pauses",
+  "model": [
+    {
+      "engine": "qwen3-tts-1.7b-voice-design",
+      "used_for": "designing each character from a written description"
+    },
+    {
+      "engine": "qwen3-tts-1.7b-base",
+      "used_for": "speaking the lines in the designed voices"
+    }
+  ],
+  "finishing": "Trimmed and levelled. The Grinch's pitch was lowered and a slight echo added; Santa's pitch was lowered slightly.",
+  "game": "https://fel101.github.io/defend-the-north-pole/",
+  "licence": "Apache-2.0: the Qwen3-TTS weights.",
+  "synthetic": "Every voice was designed from a written description; no person's recording was used or cloned.",
+  "label": "AI-generated speech: synthetic voices made by Qwen3-TTS 1.7B with Fel's Voice Lab 0.1.0, not a recording of a person speaking. IPTC digital source type: http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+  "lines": [
+    {
+      "character": "Nub",
+      "language": "English",
+      "text": "Careful with that. It's a drum kit.",
+      "seconds": 2.48
+    },
+    {
+      "character": "Holly",
+      "language": "English",
+      "text": "Best night of the year.",
+      "seconds": 1.11
+    },
+    {
+      "character": "Grinch",
+      "language": "English",
+      "text": "Christmas? Ha! I'm taking the whole thing.",
+      "seconds": 3.74
+    },
+    {
+      "character": "Pip",
+      "language": "English",
+      "text": "OH NO! SANTA!",
+      "seconds": 1.37
+    },
+    {
+      "character": "Santa",
+      "language": "English",
+      "text": "Not tonight, you green grump.",
+      "seconds": 1.77
+    },
+    {
+      "character": "Grinch",
+      "language": "English",
+      "text": "I hate snow. I hate elves. And I really hate you.",
+      "seconds": 4.35
+    },
+    {
+      "character": "Nub",
+      "language": "English",
+      "text": "Get down! Here comes the sleigh!",
+      "seconds": 2.67
+    },
+    {
+      "character": "Grinch",
+      "language": "English",
+      "text": "This is so unfair!",
+      "seconds": 1.66
+    },
+    {
+      "character": "Tansy",
+      "language": "English",
+      "text": "Nine hundred years and still no dental.",
+      "seconds": 2.11
+    }
+  ]
+}
