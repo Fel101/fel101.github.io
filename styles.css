@@ -106,6 +106,14 @@ footer { border-top: 1px solid var(--border); }
 .sample-details { margin-top: 1.5rem; }
 .sample-details summary { color: var(--accent); cursor: pointer; width: fit-content; }
 
+.policy { max-width: 46rem; padding-block: clamp(2.25rem, 6vw, 4rem); }
+.policy h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); letter-spacing: -.03em; }
+.policy h2 { font-size: 1.6rem; margin-top: 2.25rem; }
+.policy p, .policy ul { margin-block: .9rem 0; }
+.policy ul { padding-inline-start: 1.25rem; }
+.policy li + li { margin-top: .5rem; }
+.policy .policy-date { color: var(--muted); margin-bottom: 1.5rem; }
+
 @media (max-width: 54rem) {
   .hero, .sample-intro, .sample-game { grid-template-columns: 1fr; }
   .hero-art { max-width: 44rem; }
