@@ -3,6 +3,7 @@
 import argparse
 import html
 import json
+import os
 import re
 import struct
 from pathlib import Path
@@ -26,8 +27,9 @@ def open_url(url, **headers):
 
 def latest_assets(repo, *, verify=False):
     repository = f"https://github.com/{OWNER}/{repo}"
-    with open_url(f"https://api.github.com/repos/{OWNER}/{repo}/releases/latest",
-                  Accept="application/vnd.github+json") as response:
+    token = os.environ.get("GITHUB_TOKEN")          # in the daily workflow, where the shared address runs out of nameless requests
+    with open_url(f"https://api.github.com/repos/{OWNER}/{repo}/releases/latest", Accept="application/vnd.github+json",
+                  **({"Authorization": f"Bearer {token}"} if token else {})) as response:
         release = json.load(response)
     tag = release["tag_name"]
     downloads = release["assets"]

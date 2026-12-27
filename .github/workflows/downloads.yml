@@ -1,0 +1,38 @@
+# Keeps the Download buttons on each app's latest release: tools/update_downloads.py reads the releases, checks every
+# installer against its published checksum, and rewrites only the blocks between the "download" comments.
+name: Download links
+
+on:
+  schedule:
+    - cron: "23 9 * * *"      # once a day
+  workflow_dispatch:           # or by hand, right after a release
+
+permissions: {}
+
+concurrency:
+  group: downloads
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write          # to commit the two pages
+      pages: write             # a commit made here does not publish the site by itself
+    steps:
+      - uses: actions/checkout@v7
+      - name: Read the latest releases
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 tools/update_downloads.py --verify
+      - name: Publish what changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet; then echo "The links are up to date."; exit 0; fi
+          git diff --stat
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Link the latest releases" index.html voice-lab/index.html
+          git push
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
