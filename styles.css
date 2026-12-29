@@ -81,6 +81,9 @@ nav a:hover, footer a:hover { color: var(--text); text-decoration: underline; }
 .app-copy .app-job { color: var(--app-accent); font-weight: 650; }
 .app-copy .actions { margin-top: auto; padding-top: .65rem; }
 .app-copy .actions > a:not(.button) { font-size: .95rem; }
+/* Voice Slate is in the Microsoft Store, so its installer is the second choice there. */
+.slate [data-installer] { background: none; border-color: #756b7f; color: var(--text); }
+.slate [data-installer]:hover { background: none; border-color: var(--accent); }
 .workflow { border-top: 1px solid var(--border); padding-block: 2.25rem 3rem; }
 .workflow p { max-width: 43rem; margin-bottom: .6rem; }
 footer { border-top: 1px solid var(--border); }
